@@ -1,0 +1,21 @@
+{
+  "name": "mas-alla-de-la-pantalla",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Juego de plataformas narrativo basado en la historia \"Más allá de la pantalla\". Demo: Ciudad del Scroll.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "salas": "node tools/ascii-a-tiled.mjs"
+  },
+  "dependencies": {
+    "jsfxr": "^1.4.1",
+    "phaser": "^4.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

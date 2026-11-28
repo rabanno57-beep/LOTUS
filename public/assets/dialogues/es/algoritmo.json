@@ -1,0 +1,24 @@
+{
+  "tarjeta": { "titulo": "EL ALGORITMO", "lineas": ["EL ÚLTIMO MUNDO TE ESPERA."] },
+  "dialogos": {
+    "torre": [
+      { "quien": "mia", "texto": "¿Estás preparado?" },
+      { "quien": "narrador", "texto": "Leo miró sus botas rojas. Por primera vez en muchos años, ya no sentía que eran solamente un objeto antiguo. Eran la prueba de que había vivido momentos que merecían ser recordados." },
+      { "quien": "leo", "texto": "Sí.", "emocion": "serio" }
+    ]
+  },
+  "burbujas": {
+    "esperando": [{ "quien": "algoritmo", "texto": "Los estaba esperando.", "ms": 2400 }],
+    "persecucion": [{ "quien": "mia", "texto": "¡No mires atrás, Leo! ¡Corre!", "ms": 2000 }],
+    "prueba1": [{ "quien": "algoritmo", "texto": "Puedes regresar ahora mismo. Solo tienes que quedarte conmigo un poco más.", "ms": 3200 }],
+    "prueba2": [
+      { "quien": "algoritmo", "texto": "Tu madre está preparando la cena. Tomás te envió un mensaje.", "ms": 2800 },
+      { "quien": "leo", "texto": "¿Y Mía?", "ms": 1400 }
+    ],
+    "prueba3": [
+      { "quien": "algoritmo", "texto": "Ella también puede quedarse.", "ms": 2200 },
+      { "quien": "mia", "texto": "No.", "ms": 1400 }
+    ]
+  },
+  "robots": []
+}

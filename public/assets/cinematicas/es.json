@@ -1,0 +1,1405 @@
+{
+  "_comentario": "Cada cinemática es una lista de tomas. fondo = escenario; figuras = personajes (id, pose, x, y de los pies, espejo, emocion, escala); texto + quien = diálogo con retrato; texto sin quien = narración; rotulo = texto grande al centro; efectos: lluvia, brillo, pantallas, notificaciones, cuenta, blanco, apagar, luz, temblor; chat = mensajes en el teléfono; pan = desplazamiento [x, y] durante la toma.",
+  "prologo": [
+    {
+      "fondo": "negro",
+      "rotulo": "MÁS ALLÁ DE LA PANTALLA",
+      "ms": 2600
+    },
+    {
+      "fondo": "casa-atardecer",
+      "pan": [
+        -20,
+        0
+      ],
+      "texto": "Leonardo era un adolescente de diecisiete años que, aunque todavía era muy joven, sentía que los días pasaban cada vez más rápido."
+    },
+    {
+      "fondo": "cuarto-noche",
+      "pan": [
+        16,
+        0
+      ],
+      "efectos": [
+        "pantallas-cuarto"
+      ],
+      "texto": "Se despertaba, iba a la escuela, regresaba a casa y pasaba las horas frente a una pantalla. Los días eran tan parecidos que a veces le costaba distinguir uno del otro."
+    },
+    {
+      "fondo": "negro",
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 172,
+          "y": 136,
+          "escala": 2
+        }
+      ],
+      "efectos": [
+        "brillo-botas"
+      ],
+      "texto": "Siempre llevaba unas botas de color rojo intenso. Aquellas botas no eran nuevas. Para los demás, eran solamente unos zapatos viejos. Para él, aunque no siempre lo recordara, significaban algo más."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "pan": [
+        -24,
+        0
+      ],
+      "figuras": [
+        {
+          "id": "leoNino",
+          "pose": "caminar",
+          "x": 150,
+          "y": 160,
+          "mover": 36
+        }
+      ],
+      "texto": "Todo había comenzado durante una excursión escolar. Por la tarde, una lluvia inesperada obligó a los profesores a organizar el regreso."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "temblor"
+      ],
+      "figuras": [
+        {
+          "id": "leoNino",
+          "pose": "agachado",
+          "x": 140,
+          "y": 168,
+          "emocion": "sorpresa"
+        }
+      ],
+      "texto": "En medio de la confusión, Leo resbaló cerca de un arroyo y perdió sus zapatos. Uno quedó atrapado entre unas piedras y el otro desapareció bajo el agua."
+    },
+    {
+      "fondo": "botas-arbol",
+      "efectos": [
+        "lluvia",
+        "brillo"
+      ],
+      "pan": [
+        0,
+        -8
+      ],
+      "texto": "Mientras los profesores buscaban una solución, Leo encontró unas botas rojas junto a un árbol. Eran demasiado grandes para él, pero estaban secas."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "brazo",
+          "x": 110,
+          "y": 162,
+          "emocion": "sorpresa"
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 200,
+          "y": 162,
+          "espejo": true,
+          "botas": true
+        }
+      ],
+      "quien": "mateo",
+      "emocion": "sorpresa",
+      "texto": "¡Ahí están!"
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "pie",
+          "x": 110,
+          "y": 162
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 200,
+          "y": 162,
+          "espejo": true,
+          "botas": true
+        }
+      ],
+      "quien": "leoNino",
+      "emocion": "sorpresa",
+      "texto": "¿Son tuyas?"
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "pie",
+          "x": 110,
+          "y": 162,
+          "emocion": "feliz"
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 200,
+          "y": 162,
+          "espejo": true,
+          "botas": true
+        }
+      ],
+      "quien": "mateo",
+      "texto": "Sí. Pensé que las había perdido... Quédatelas."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "pie",
+          "x": 110,
+          "y": 162
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 200,
+          "y": 162,
+          "espejo": true,
+          "botas": true
+        }
+      ],
+      "quien": "leoNino",
+      "texto": "¿Qué? Pero son tuyas."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "pie",
+          "x": 110,
+          "y": 162,
+          "emocion": "feliz"
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 200,
+          "y": 162,
+          "espejo": true,
+          "botas": true
+        }
+      ],
+      "quien": "mateo",
+      "emocion": "feliz",
+      "texto": "Lo sé. Pero quiero que las tengas tú. Creo que algún día vas a necesitarlas más que yo."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia"
+      ],
+      "pan": [
+        12,
+        0
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "caminar",
+          "x": 138,
+          "y": 162,
+          "emocion": "feliz",
+          "mover": 24
+        },
+        {
+          "id": "leoNino",
+          "pose": "caminar",
+          "x": 202,
+          "y": 162,
+          "botas": true,
+          "mover": 36
+        }
+      ],
+      "quien": "mateo",
+      "emocion": "feliz",
+      "texto": "Si algún día te olvidas de mí, mira las botas."
+    },
+    {
+      "fondo": "negro",
+      "texto": "Leo prometió que nunca lo haría. Pero las promesas de los niños a veces se enfrentan al paso del tiempo."
+    },
+    {
+      "fondo": "negro",
+      "texto": "Los años pasaron. Leo conservó las botas, pero el recuerdo de aquel niño empezó a desvanecerse. A veces, uno comienza a perder algo poco a poco. Sin darse cuenta."
+    }
+  ],
+  "cinco-minutos": [
+    {
+      "fondo": "negro",
+      "rotulo": "CAPÍTULO 1\nCINCO MINUTOS MÁS",
+      "ms": 2600
+    },
+    {
+      "fondo": "cuarto-dia",
+      "efectos": [
+        "vibrar"
+      ],
+      "texto": "El teléfono de Leo vibró a las seis y media de la mañana. Apagó la alarma. Después revisó las notificaciones."
+    },
+    {
+      "fondo": "telefono",
+      "chat": [
+        {
+          "de": "sistema",
+          "texto": "1 mensaje de un amigo"
+        },
+        {
+          "de": "sistema",
+          "texto": "3 videos recomendados"
+        },
+        {
+          "de": "sistema",
+          "texto": "1 publicación nueva"
+        },
+        {
+          "de": "sistema",
+          "texto": "2 mensajes en un grupo"
+        }
+      ],
+      "texto": "Cuando finalmente miró la hora, habían pasado veinte minutos."
+    },
+    {
+      "fondo": "cocina",
+      "figuras": [
+        {
+          "id": "mama",
+          "pose": "brazo",
+          "x": 160,
+          "y": 176,
+          "emocion": "sorpresa"
+        }
+      ],
+      "quien": "mama",
+      "emocion": "sorpresa",
+      "texto": "¡Leo! ¡Vas a llegar tarde!"
+    },
+    {
+      "fondo": "cuarto-dia",
+      "quien": "leo",
+      "emocion": "sorpresa",
+      "texto": "¡Ya voy!"
+    }
+  ],
+  "noche": [
+    {
+      "fondo": "cuarto-noche",
+      "rotulo": "11:00 p. m.",
+      "texto": "Esa noche, Leo hizo la tarea con el teléfono al lado. Cada vez que aparecía un video interesante, se decía que lo vería después."
+    },
+    {
+      "fondo": "cuarto-noche",
+      "rotulo": "12:00 a. m.",
+      "efectos": [
+        "pantallas-cuarto"
+      ],
+      "texto": "Pero después aparecía otro. Y otro."
+    },
+    {
+      "fondo": "cuarto-noche",
+      "rotulo": "1:00 a. m.",
+      "quien": "leo",
+      "emocion": "triste",
+      "texto": "Solo cinco minutos más."
+    },
+    {
+      "fondo": "cuarto-noche",
+      "efectos": [
+        "apagar"
+      ],
+      "texto": "Se quedó mirando el techo. Pensó en Tomás. En su madre. En las fotografías. Y en aquel niño cuyo rostro ya no podía recordar."
+    },
+    {
+      "fondo": "negro",
+      "texto": "Por primera vez, se preguntó cuántas cosas habría dejado pasar mientras miraba una pantalla. No encontró una respuesta."
+    }
+  ],
+  "cuenta-regresiva": [
+    {
+      "fondo": "negro",
+      "rotulo": "CAPÍTULO 2\nLA HABITACIÓN SIN TIEMPO",
+      "ms": 2600
+    },
+    {
+      "fondo": "telefono",
+      "chat": [
+        {
+          "de": "sistema",
+          "texto": "«Hay recuerdos que todavía no has terminado de perder»."
+        }
+      ],
+      "texto": "Había una notificación que no recordaba haber recibido. No tenía nombre de aplicación, imagen ni sonido."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "pantalla-video"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "caminar",
+          "x": 172,
+          "y": 160,
+          "botas": true,
+          "mover": 30
+        }
+      ],
+      "texto": "Apareció un video: un camino rodeado de árboles. Al fondo, un niño caminaba con unas botas rojas. Giró la cabeza, como si estuviera mirando directamente hacia él."
+    },
+    {
+      "fondo": "cuarto-dia",
+      "efectos": [
+        "temblor"
+      ],
+      "texto": "Al pasar frente al espejo, Leo creyó escuchar una voz: «No te olvides»."
+    },
+    {
+      "fondo": "telefono",
+      "efectos": [
+        "cuenta",
+        "blanco"
+      ],
+      "ms": 6500,
+      "texto": "Su teléfono vibró. Esta vez, la pantalla mostraba una cuenta regresiva."
+    }
+  ],
+  "recuerdo-torre": [
+    {
+      "fondo": "casa-infancia",
+      "efectos": [
+        "recuerdo",
+        "bloques"
+      ],
+      "figuras": [
+        {
+          "id": "leoNino",
+          "pose": "sentado",
+          "x": 136,
+          "y": 160,
+          "emocion": "feliz"
+        },
+        {
+          "id": "mateo",
+          "pose": "sentado",
+          "x": 200,
+          "y": 160,
+          "espejo": true,
+          "emocion": "feliz"
+        }
+      ],
+      "texto": "Estaba sentado en el suelo de su habitación, construyendo una torre con bloques de colores. El niño de las botas rojas estaba junto a él. Ambos reían mientras la torre se derrumbaba."
+    },
+    {
+      "fondo": "negro",
+      "quien": "leo",
+      "emocion": "sorpresa",
+      "texto": "¡Lo vi! ¡Era él! El niño de las botas. Creo que estaba jugando conmigo."
+    }
+  ],
+  "recuerdo-promesa": [
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "leoNino",
+          "pose": "sentado",
+          "x": 143,
+          "y": 166,
+          "botas": true
+        },
+        {
+          "id": "mateo",
+          "pose": "sentado",
+          "x": 207,
+          "y": 166,
+          "espejo": true,
+          "emocion": "triste"
+        }
+      ],
+      "texto": "El niño estaba sentado a su lado durante la excursión. Le estaba contando que tenía miedo de perderse en el bosque."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "leoNino",
+          "pose": "sentado",
+          "x": 143,
+          "y": 166,
+          "botas": true,
+          "emocion": "feliz"
+        },
+        {
+          "id": "mateo",
+          "pose": "sentado",
+          "x": 207,
+          "y": 166,
+          "espejo": true
+        }
+      ],
+      "texto": "Leo le había prometido que no lo dejaría solo."
+    },
+    {
+      "fondo": "negro",
+      "quien": "leo",
+      "emocion": "triste",
+      "texto": "Yo le prometí algo... Todavía no lo recuerdo."
+    }
+  ],
+  "recuerdo-foto": [
+    {
+      "fondo": "casa-infancia",
+      "pan": [
+        16,
+        -6
+      ],
+      "texto": "Sobre una repisa, Leo encontró una fotografía de la excursión. Aparecía él, con las botas rojas, junto a un niño de cabello oscuro. Ambos sonreían."
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "«Para Leo, mi compañero de aventuras.\nNo olvides que prometimos\nencontrar el camino de regreso».\n\nM. A.",
+      "ms": 6000
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "recuerdo"
+      ],
+      "texto": "Leo cerró los ojos. Escuchó el sonido del arroyo. Sintió el frío de la lluvia. Recordó las botas demasiado grandes."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "pie",
+          "x": 172,
+          "y": 162,
+          "emocion": "feliz"
+        }
+      ],
+      "quien": "mateo",
+      "emocion": "feliz",
+      "texto": "Si algún día te olvidas de mí, mira las botas."
+    },
+    {
+      "fondo": "casa-infancia",
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "Creo que ya sé por dónde tenemos que ir."
+    },
+    {
+      "fondo": "casa-infancia",
+      "texto": "Esta vez no necesitaba llevarse la fotografía. Había recuperado algo más importante: el recuerdo de que aquel día había tenido un amigo."
+    }
+  ],
+  "daniel": [
+    {
+      "fondo": "torre-notificaciones",
+      "efectos": [
+        "notificaciones",
+        "temblor"
+      ],
+      "quien": "algoritmo",
+      "texto": "Mía, tu hermano te está olvidando. Si hubieras prestado más atención, tendrías más recuerdos con él."
+    },
+    {
+      "fondo": "torre-notificaciones",
+      "efectos": [
+        "notificaciones"
+      ],
+      "quien": "algoritmo",
+      "texto": "Todavía puedes recuperarlos. Solo tienes que quedarte aquí. Yo puedo mostrarte cada momento que perdiste."
+    },
+    {
+      "fondo": "torre-notificaciones",
+      "quien": "mia",
+      "emocion": "triste",
+      "texto": "¡Es mi hermano! ¡No entiendes lo que se siente!"
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo",
+        "luz"
+      ],
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 146,
+          "y": 160
+        },
+        {
+          "id": "mia",
+          "pose": "agachado",
+          "x": 210,
+          "y": 160,
+          "espejo": true,
+          "emocion": "triste"
+        }
+      ],
+      "quien": "mia",
+      "emocion": "triste",
+      "texto": "Lo siento. Debí haber estado contigo."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 146,
+          "y": 160
+        },
+        {
+          "id": "mia",
+          "pose": "agachado",
+          "x": 210,
+          "y": 160,
+          "espejo": true,
+          "emocion": "triste"
+        }
+      ],
+      "texto": "Daniel no respondió. Era solamente un recuerdo."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo"
+      ],
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "No puedes cambiar lo que ya pasó."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo"
+      ],
+      "quien": "mia",
+      "emocion": "triste",
+      "texto": "Entonces, ¿para qué sirve recordar?"
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo"
+      ],
+      "quien": "leo",
+      "texto": "Para entender qué queremos hacer diferente cuando tengamos otra oportunidad."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo",
+        "luz"
+      ],
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "brazo",
+          "x": 160,
+          "y": 160,
+          "emocion": "feliz"
+        }
+      ],
+      "texto": "La pantalla mostró una última imagen: Daniel levantaba una caja y sonreía. Después, el ruido de las notificaciones se apagó lentamente."
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "«No puedo recuperar todos los momentos\nque perdí, pero puedo aprender\na no seguir perdiéndolos».",
+      "ms": 5200
+    }
+  ],
+  "mateo": [
+    {
+      "fondo": "salon-espejos",
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "sentado",
+          "x": 108,
+          "y": 150,
+          "emocion": "feliz",
+          "botas": true
+        },
+        {
+          "id": "leoNino",
+          "pose": "sentado",
+          "x": 196,
+          "y": 150,
+          "espejo": true,
+          "emocion": "feliz"
+        }
+      ],
+      "texto": "Leo miró su propio espejo. La imagen mostraba al niño de las botas rojas. Esta vez podía ver claramente su rostro."
+    },
+    {
+      "fondo": "salon-espejos",
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "¿Quién eres? Dime tu nombre."
+    },
+    {
+      "fondo": "salon-espejos",
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "brazo",
+          "x": 150,
+          "y": 150,
+          "emocion": "feliz",
+          "botas": true
+        }
+      ],
+      "efectos": [
+        "brillo"
+      ],
+      "texto": "El niño levantó una bota roja. Leo observó el gesto. Y recordó. Recordó el nombre. Recordó la promesa."
+    },
+    {
+      "fondo": "bosque-sol",
+      "efectos": [
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "pie",
+          "x": 128,
+          "y": 162,
+          "emocion": "feliz"
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 192,
+          "y": 162,
+          "espejo": true,
+          "botas": true,
+          "emocion": "feliz"
+        }
+      ],
+      "texto": "Antes de separarse, habían prometido volver a encontrarse algún día. Pero nunca volvieron a verse."
+    },
+    {
+      "fondo": "salon-espejos",
+      "quien": "leo",
+      "emocion": "triste",
+      "texto": "Mateo."
+    },
+    {
+      "fondo": "salon-espejos",
+      "efectos": [
+        "romper",
+        "brillo"
+      ],
+      "quien": "leo",
+      "emocion": "triste",
+      "texto": "Lo siento, Mateo. Prometí no olvidarte."
+    },
+    {
+      "fondo": "negro",
+      "efectos": [
+        "brillo-botas"
+      ],
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 172,
+          "y": 136,
+          "escala": 2
+        }
+      ],
+      "texto": "El espejo se rompió en miles de pequeñas luces. Una de ellas flotó hasta las botas de Leo y se convirtió en un símbolo rojo."
+    }
+  ],
+  "algoritmo-final": [
+    {
+      "fondo": "sala-algoritmo",
+      "figuras": [
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 61,
+          "y": 164,
+          "emocion": "serio"
+        },
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 125,
+          "y": 164,
+          "emocion": "serio"
+        },
+        {
+          "id": "algoritmo",
+          "x": 236,
+          "y": 150
+        }
+      ],
+      "efectos": [
+        "pantallas"
+      ],
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "¿Por qué nos trajiste aquí?"
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "algoritmo",
+      "texto": "Yo no los traje. Ustedes llegaron por su cuenta."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "mia",
+      "emocion": "serio",
+      "texto": "Nos ofreciste distracciones."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "algoritmo",
+      "texto": "Les ofrecí entretenimiento."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "mia",
+      "emocion": "serio",
+      "texto": "Nos hiciste olvidar."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "algoritmo",
+      "texto": "Ustedes dejaron de recordar."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "¡Nos quitaste tiempo!"
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "efectos": [
+        "pantallas"
+      ],
+      "quien": "algoritmo",
+      "texto": "El tiempo nunca fue mío. Yo no les ordené que se quedaran. Solo les ofrecí algo interesante. Después algo más interesante. Ustedes regresaron una y otra vez."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "mia",
+      "emocion": "triste",
+      "texto": "Entonces, ¿todo es culpa nuestra?"
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "algoritmo",
+      "texto": "La culpa no cambia nada. Lo importante es lo que harán cuando vuelvan a tener la oportunidad de elegir."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 141,
+          "y": 160,
+          "emocion": "feliz"
+        },
+        {
+          "id": "mia",
+          "pose": "sentado",
+          "x": 205,
+          "y": 160,
+          "espejo": true,
+          "emocion": "feliz"
+        }
+      ],
+      "quien": "algoritmo",
+      "texto": "Puedo mostrarte a Daniel. Puedo devolverte cada tarde que perdiste."
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "«No quiero pasar el resto de mi vida\ndeseando haber estado presente».",
+      "ms": 4600
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "figuras": [
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 61,
+          "y": 164,
+          "emocion": "serio"
+        },
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 125,
+          "y": 164,
+          "emocion": "serio"
+        },
+        {
+          "id": "algoritmo",
+          "x": 236,
+          "y": 150
+        }
+      ],
+      "quien": "mia",
+      "emocion": "serio",
+      "texto": "No puedes devolverme el tiempo. Solo puedes mostrarme imágenes de lo que perdí."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "Quiero volver a mi vida. Quiero hablar con mi familia sin estar pensando en el teléfono. Quiero escuchar a mis amigos."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "leo",
+      "emocion": "serio",
+      "texto": "No quiero dejar de usar la tecnología. Quiero aprender a elegir cuándo usarla."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "efectos": [
+        "temblor"
+      ],
+      "quien": "algoritmo",
+      "texto": "Si regresan, volverán a encontrarme. Entonces, ¿por qué creen que esta vez será diferente?"
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "quien": "leo",
+      "emocion": "feliz",
+      "texto": "Porque ahora sabemos que siempre podemos elegir volver a prestar atención."
+    },
+    {
+      "fondo": "sala-algoritmo",
+      "efectos": [
+        "apagar"
+      ],
+      "quien": "algoritmo",
+      "texto": "Recuerden algo. Yo no desaparezco cuando apagan una pantalla. La diferencia está en quién decide cuándo volver a encenderla."
+    },
+    {
+      "fondo": "negro",
+      "texto": "Leo había comprendido que vencer al Algoritmo no significaba destruir la tecnología. Significaba recuperar el control sobre su propia atención."
+    }
+  ],
+  "pantalla-vacia": [
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "sentado",
+          "x": 124,
+          "y": 166,
+          "emocion": "feliz"
+        },
+        {
+          "id": "leoNino",
+          "pose": "sentado",
+          "x": 204,
+          "y": 166,
+          "espejo": true,
+          "emocion": "feliz",
+          "botas": true
+        }
+      ],
+      "texto": "La pantalla mostró la excursión. Mateo estaba sentado junto a él bajo un árbol. Ambos tenían las botas mojadas y las rodillas cubiertas de barro. Mateo se reía. Leo también."
+    },
+    {
+      "fondo": "bosque-lluvia",
+      "efectos": [
+        "lluvia",
+        "recuerdo"
+      ],
+      "figuras": [
+        {
+          "id": "mateo",
+          "pose": "brazo",
+          "x": 140,
+          "y": 162,
+          "emocion": "feliz"
+        },
+        {
+          "id": "leoNino",
+          "pose": "pie",
+          "x": 204,
+          "y": 162,
+          "espejo": true
+        }
+      ],
+      "quien": "mateo",
+      "emocion": "feliz",
+      "texto": "Si algún día te olvidas de mí, mira las botas."
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "«¿QUÉ ES LO QUE REALMENTE\nQUIERES CONSERVAR?»",
+      "ms": 4200
+    },
+    {
+      "fondo": "habitacion-blanca",
+      "texto": "Un objeto podía ayudarlo a recordar sin reemplazar el acto de recordar. Las botas solo podían recordarle que alguna vez había conocido a alguien importante. Y que aquella persona había confiado en él."
+    }
+  ],
+  "final-continuar": [
+    {
+      "fondo": "salon-pantallas-gris",
+      "efectos": [
+        "apagar"
+      ],
+      "texto": "Leo comprendió que había elegido quedarse en un lugar donde podía observar su vida sin tener que vivirla."
+    },
+    {
+      "fondo": "negro",
+      "quien": "leo",
+      "emocion": "triste",
+      "texto": "Ma... Ma..."
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "«PUEDES PASAR TODA UNA VIDA MIRANDO\nLO QUE EXISTE FUERA DE TI\nY OLVIDARTE DE VIVIR\nLO QUE EXISTE DENTRO DE TI».",
+      "ms": 6500
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "¿Cinco minutos más?",
+      "ms": 3500
+    }
+  ],
+  "despertar": [
+    {
+      "fondo": "negro",
+      "efectos": [
+        "luz"
+      ],
+      "texto": "La pantalla se quedó en negro. Después, la habitación comenzó a llenarse de una luz cálida."
+    },
+    {
+      "fondo": "bosque-sol",
+      "efectos": [
+        "luz"
+      ],
+      "pan": [
+        -16,
+        0
+      ],
+      "texto": "Estaba nuevamente en el bosque. La lluvia había terminado. El arroyo corría tranquilamente entre las piedras."
+    },
+    {
+      "fondo": "bosque-sol",
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 141,
+          "y": 164
+        },
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 205,
+          "y": 164,
+          "espejo": true
+        }
+      ],
+      "quien": "mia",
+      "texto": "¿Crees que regresaremos a casa?"
+    },
+    {
+      "fondo": "bosque-sol",
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 141,
+          "y": 164,
+          "emocion": "feliz"
+        },
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 205,
+          "y": 164,
+          "espejo": true
+        }
+      ],
+      "quien": "leo",
+      "emocion": "feliz",
+      "texto": "Creo que ya estamos encontrando el camino."
+    },
+    {
+      "fondo": "cuarto-dia",
+      "efectos": [
+        "luz"
+      ],
+      "texto": "Leo abrió los ojos. Estaba en su cama. La luz de la mañana entraba por la ventana. Su teléfono descansaba sobre la mesa."
+    },
+    {
+      "fondo": "telefono",
+      "chat": [
+        {
+          "de": "sistema",
+          "texto": "12 mensajes sin responder"
+        },
+        {
+          "de": "sistema",
+          "texto": "Videos nuevos"
+        },
+        {
+          "de": "sistema",
+          "texto": "Publicaciones"
+        }
+      ],
+      "texto": "Por costumbre, extendió el dedo hacia la pantalla. Pero se detuvo. Miró por la ventana."
+    }
+  ],
+  "tomas-mensaje": [
+    {
+      "fondo": "telefono",
+      "chat": [
+        {
+          "de": "leo",
+          "texto": "Perdón por no escucharte estos días."
+        }
+      ],
+      "texto": "Más tarde, escribió a Tomás. Le pidió disculpas por no haberlo escuchado durante los últimos días."
+    },
+    {
+      "fondo": "telefono",
+      "chat": [
+        {
+          "de": "leo",
+          "texto": "Perdón por no escucharte estos días."
+        },
+        {
+          "de": "tomas",
+          "texto": "No pasa nada. ¿Quieres ir al parque el sábado?"
+        }
+      ],
+      "texto": "Tomás tardó un poco en responder."
+    },
+    {
+      "fondo": "telefono",
+      "chat": [
+        {
+          "de": "tomas",
+          "texto": "No pasa nada. ¿Quieres ir al parque el sábado?"
+        },
+        {
+          "de": "leo",
+          "texto": "Sí. Pero esta vez prometo escucharte."
+        }
+      ],
+      "ms": 4200
+    }
+  ],
+  "mia-daniel": [
+    {
+      "fondo": "negro",
+      "texto": "Mientras tanto, en otra casa, Mía despertó en su habitación. Vio una fotografía de su hermano Daniel. Después salió de su cuarto y fue a buscarlo."
+    },
+    {
+      "fondo": "patio-daniel",
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 150,
+          "y": 160
+        },
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 220,
+          "y": 160,
+          "espejo": true
+        }
+      ],
+      "quien": "mia",
+      "texto": "Hola, Daniel. ¿Qué estás construyendo?"
+    },
+    {
+      "fondo": "patio-daniel",
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 150,
+          "y": 160
+        },
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 220,
+          "y": 160,
+          "espejo": true
+        }
+      ],
+      "quien": "daniel",
+      "texto": "Una ciudad."
+    },
+    {
+      "fondo": "patio-daniel",
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 150,
+          "y": 160
+        },
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 220,
+          "y": 160,
+          "espejo": true,
+          "emocion": "feliz"
+        }
+      ],
+      "quien": "mia",
+      "emocion": "feliz",
+      "texto": "¿Puedo ayudarte?"
+    },
+    {
+      "fondo": "patio-daniel",
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 150,
+          "y": 160,
+          "emocion": "serio"
+        },
+        {
+          "id": "mia",
+          "pose": "pie",
+          "x": 220,
+          "y": 160,
+          "espejo": true
+        }
+      ],
+      "quien": "daniel",
+      "emocion": "serio",
+      "texto": "¿No estás ocupada?"
+    },
+    {
+      "fondo": "patio-daniel",
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "sentado",
+          "x": 141,
+          "y": 160
+        },
+        {
+          "id": "mia",
+          "pose": "sentado",
+          "x": 205,
+          "y": 160,
+          "espejo": true,
+          "emocion": "feliz"
+        }
+      ],
+      "quien": "mia",
+      "emocion": "feliz",
+      "texto": "Hoy no. Hoy quiero estar aquí contigo."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "luz"
+      ],
+      "figuras": [
+        {
+          "id": "daniel",
+          "pose": "brazo",
+          "x": 141,
+          "y": 160,
+          "emocion": "feliz"
+        },
+        {
+          "id": "mia",
+          "pose": "sentado",
+          "x": 205,
+          "y": 160,
+          "espejo": true,
+          "emocion": "feliz"
+        }
+      ],
+      "quien": "daniel",
+      "emocion": "feliz",
+      "texto": "Entonces ayúdame a construir el puente."
+    },
+    {
+      "fondo": "patio-daniel",
+      "efectos": [
+        "luz"
+      ],
+      "texto": "Mía tomó la caja. Y juntos comenzaron a trabajar. No todo se arregló de inmediato. Pero ambos habían comprendido algo importante."
+    }
+  ],
+  "noche-final": [
+    {
+      "fondo": "cuarto-noche",
+      "texto": "Esa noche, Leo colocó las botas rojas junto a su cama. Después tomó una hoja y escribió:"
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "«No quiero olvidar las cosas que me\nhicieron ser quien soy. Quiero seguir\ncreando recuerdos que algún día\npueda mirar con cariño».",
+      "ms": 6000
+    },
+    {
+      "fondo": "cuarto-noche",
+      "efectos": [
+        "apagar"
+      ],
+      "texto": "Su teléfono seguía sobre la mesa. Podía tomarlo. Pero aquella noche decidió descansar. Y mientras cerraba los ojos, recordó la voz de Mateo."
+    },
+    {
+      "fondo": "negro",
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 172,
+          "y": 136,
+          "escala": 2,
+          "emocion": "feliz"
+        }
+      ],
+      "efectos": [
+        "brillo-botas"
+      ],
+      "texto": "Ya no necesitaba mirar las botas para recordar a su amigo. Pero sabía que, cada vez que las viera, recordaría también la lección que había aprendido."
+    }
+  ],
+  "epilogo-fin": [
+    {
+      "fondo": "parque",
+      "efectos": [
+        "luz"
+      ],
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "caminar",
+          "x": 138,
+          "y": 166,
+          "emocion": "feliz",
+          "mover": 40
+        },
+        {
+          "id": "tomas",
+          "pose": "caminar",
+          "x": 202,
+          "y": 166,
+          "espejo": true,
+          "emocion": "feliz",
+          "mover": 40
+        }
+      ],
+      "texto": "Mientras se alejaban, el teléfono de Leo vibró una vez más. Pero él no lo escuchó. Estaba demasiado ocupado conversando con su amigo."
+    },
+    {
+      "fondo": "parque",
+      "efectos": [
+        "luz"
+      ],
+      "texto": "Leo no dejó de usar la tecnología. Aprendió a darle un lugar en su vida sin permitir que ocupara todos los demás."
+    },
+    {
+      "fondo": "negro",
+      "efectos": [
+        "brillo-botas"
+      ],
+      "figuras": [
+        {
+          "id": "leo",
+          "pose": "pie",
+          "x": 172,
+          "y": 136,
+          "escala": 2,
+          "emocion": "feliz"
+        }
+      ],
+      "texto": "Y las botas rojas continuaron acompañándolo. No como una promesa de que nunca volvería a olvidar. Sino como un recordatorio de que siempre podía elegir prestar atención."
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "Porque el verdadero peligro no está\nen mirar una pantalla, sino en olvidar\ntodo lo que existe cuando\nlevantamos la mirada.",
+      "ms": 7000
+    },
+    {
+      "fondo": "negro",
+      "rotulo": "FIN",
+      "ms": 3000
+    }
+  ]
+}

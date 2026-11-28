@@ -1,0 +1,43 @@
+{
+  "tarjeta": { "titulo": "EL MUNDO DE LOS RECUERDOS", "lineas": ["NO HABÍA ANUNCIOS.", "NO HABÍA NOTIFICACIONES."] },
+  "dialogos": {
+    "mia_recuerdos": [
+      { "quien": "narrador", "texto": "Solo un cielo azul, un camino de tierra y árboles que se movían suavemente con el viento." },
+      { "quien": "leo", "texto": "Por fin un lugar tranquilo.", "emocion": "feliz" },
+      { "quien": "mia", "texto": "No te acostumbres. Este mundo puede ser más difícil de lo que parece.", "emocion": "feliz" }
+    ],
+    "escuela": [
+      { "quien": "narrador", "texto": "Leo reconoció el edificio inmediatamente. Era su antigua escuela primaria. En una esquina encontró una mochila azul. Era la suya." }
+    ],
+    "dibujo": [
+      { "quien": "narrador", "texto": "En el dibujo aparecían dos niños. Uno llevaba una camiseta verde. El otro tenía unas botas rojas enormes. Debajo, con letras torcidas: «LOS AMIGOS NO SE OLVIDAN»." },
+      { "quien": "leo", "texto": "Yo hice esto.", "emocion": "triste" },
+      { "quien": "mia", "texto": "¿Quién es el otro niño?" },
+      { "quien": "leo", "texto": "No lo sé." },
+      { "quien": "mia", "texto": "Pero recuerdas que era tu amigo.", "emocion": "feliz" },
+      { "quien": "narrador", "texto": "El salón comenzó a transformarse. Este lugar estaba mezclando sus recuerdos con las cosas que habían ocupado su atención." },
+      { "quien": "narrador", "texto": "Leo, en el parque con Tomás. Leo, solo en su habitación. Su madre hablándole desde la puerta. Él, sin levantar la mirada. Estaba presente físicamente. Su atención estaba en otra parte." },
+      { "quien": "leo", "texto": "No pensé que fuera así.", "emocion": "triste" }
+    ],
+    "mia_daniel": [
+      { "quien": "mia", "texto": "Cuando llegué aquí, creía que todo se arreglaría si encontraba mi teléfono y regresaba a casa." },
+      { "quien": "leo", "texto": "¿Y qué pasó?" },
+      { "quien": "mia", "texto": "Empecé a recordar cosas que prefería no recordar. Mi hermano menor se llama Daniel. Tiene diez años. Siempre quería jugar conmigo, pero yo casi nunca tenía tiempo.", "emocion": "triste" },
+      { "quien": "mia", "texto": "Yo tenía muchos seguidores en una red social. Si una publicación no recibía suficientes reacciones, sentía que había hecho algo mal." },
+      { "quien": "mia", "texto": "Una tarde construyó una ciudad con cajas de cartón. Quería enseñármela. Yo estaba grabando un video y le pedí que se quitara porque aparecía detrás de mí.", "emocion": "triste" },
+      { "quien": "mia", "texto": "Se fue a su habitación. Cuando terminé, ya no quiso enseñarme su ciudad. Un día dejó de pedírmelo.", "emocion": "triste" },
+      { "quien": "mia", "texto": "Podía recordar cada comentario que había recibido. Pero casi no podía recordar la última vez que había jugado con mi hermano. Y eso fue lo que más me dolió.", "emocion": "triste" },
+      { "quien": "leo", "texto": "¿Crees que todavía podamos cambiar?", "emocion": "serio" },
+      { "quien": "mia", "texto": "Si podemos elegir qué hacemos a partir de ahora, entonces sí." }
+    ],
+    "casa": [
+      { "quien": "narrador", "texto": "Al otro lado apareció un camino que conducía a una casa pequeña. Leo reconoció el jardín. Era la casa donde había vivido cuando era niño." }
+    ]
+  },
+  "burbujas": {
+    "mochila": [{ "quien": "narrador", "texto": "Dentro había lápices, cuadernos y un dibujo hecho con crayones.", "ms": 2800 }],
+    "pizarra": [{ "quien": "mia", "texto": "Quizá ese dibujo tiene un lugar en este salón.", "ms": 2800 }],
+    "repisa": [{ "quien": "mia", "texto": "Mira la repisa. Hay algo ahí arriba.", "ms": 2400 }]
+  },
+  "robots": []
+}

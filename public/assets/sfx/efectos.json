@@ -1,0 +1,16 @@
+{
+  "salto":        { "wave_type": 0, "p_base_freq": 0.36, "p_freq_ramp": 0.22, "p_env_sustain": 0.06, "p_env_decay": 0.12, "p_duty": 0.55, "p_hpf_freq": 0.08, "sound_vol": 0.14 },
+  "aterrizar":    { "wave_type": 3, "p_base_freq": 0.12, "p_env_sustain": 0.02, "p_env_decay": 0.07, "p_lpf_freq": 0.45, "sound_vol": 0.10 },
+  "atencion_on":  { "wave_type": 2, "p_base_freq": 0.28, "p_freq_ramp": 0.06, "p_env_attack": 0.06, "p_env_sustain": 0.12, "p_env_decay": 0.3, "p_vib_strength": 0.1, "p_vib_speed": 0.4, "sound_vol": 0.16 },
+  "atencion_off": { "wave_type": 2, "p_base_freq": 0.32, "p_freq_ramp": -0.08, "p_env_sustain": 0.04, "p_env_decay": 0.14, "sound_vol": 0.09 },
+  "reaparecer":   { "wave_type": 2, "p_base_freq": 0.22, "p_freq_ramp": 0.28, "p_env_sustain": 0.05, "p_env_decay": 0.22, "sound_vol": 0.14 },
+  "caer":         { "wave_type": 3, "p_base_freq": 0.28, "p_freq_ramp": -0.2, "p_env_sustain": 0.1, "p_env_decay": 0.3, "p_lpf_freq": 0.6, "sound_vol": 0.12 },
+  "suelo_falla":  { "wave_type": 1, "p_base_freq": 0.2, "p_freq_ramp": -0.15, "p_env_sustain": 0.03, "p_env_decay": 0.1, "p_lpf_freq": 0.5, "sound_vol": 0.08 },
+  "fragmento":    { "wave_type": 0, "p_base_freq": 0.34, "p_arp_mod": 0.42, "p_arp_speed": 0.62, "p_env_sustain": 0.22, "p_env_decay": 0.6, "p_env_punch": 0.3, "p_duty": 0.4, "sound_vol": 0.16 },
+  "blip":         { "wave_type": 0, "p_base_freq": 0.52, "p_env_sustain": 0.015, "p_env_decay": 0.03, "p_hpf_freq": 0.15, "sound_vol": 0.05 },
+  "blip_mia":     { "wave_type": 0, "p_base_freq": 0.6, "p_env_sustain": 0.015, "p_env_decay": 0.03, "p_hpf_freq": 0.15, "sound_vol": 0.05 },
+  "menu":         { "wave_type": 0, "p_base_freq": 0.45, "p_env_sustain": 0.02, "p_env_decay": 0.06, "sound_vol": 0.08 },
+  "notificacion": { "wave_type": 2, "p_base_freq": 0.62, "p_arp_mod": 0.3, "p_arp_speed": 0.55, "p_env_sustain": 0.04, "p_env_decay": 0.1, "sound_vol": 0.06 },
+  "puerta":       { "wave_type": 3, "p_base_freq": 0.08, "p_env_sustain": 0.15, "p_env_decay": 0.45, "p_lpf_freq": 0.3, "sound_vol": 0.2 },
+  "algoritmo":    { "wave_type": 1, "p_base_freq": 0.1, "p_freq_ramp": 0.02, "p_env_attack": 0.2, "p_env_sustain": 0.5, "p_env_decay": 0.6, "p_vib_strength": 0.5, "p_vib_speed": 0.3, "p_lpf_freq": 0.35, "sound_vol": 0.14 }
+}

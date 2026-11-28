@@ -1,0 +1,24 @@
+{
+  "dialogos": {},
+  "burbujas": {
+    "inicio": [{ "quien": "narrador", "texto": "Al principio, todo parecía perfecto. Podía ver cualquier recuerdo.", "ms": 3000 }],
+    "vuelta1": [
+      { "quien": "narrador", "texto": "Las imágenes se repetían. La misma conversación. La misma fotografía.", "ms": 2800 },
+      { "quien": "voz", "texto": "¿Quieres ver algo más?", "ms": 1800 },
+      { "quien": "leo", "texto": "No.", "ms": 1200 }
+    ],
+    "vuelta2": [
+      { "quien": "voz", "texto": "¿Quieres volver a ver a Mateo?", "ms": 2000 },
+      { "quien": "voz", "texto": "¿Quieres recordar otro momento?", "ms": 2000 }
+    ],
+    "vuelta3": [
+      { "quien": "leo", "texto": "Quiero salir.", "ms": 1600 },
+      { "quien": "voz", "texto": "Entonces, ¿por qué continuaste?", "ms": 2200 }
+    ],
+    "vuelta4": [
+      { "quien": "leo", "texto": "Cinco minutos más.", "ms": 1600 },
+      { "quien": "leo", "texto": "Después.", "ms": 1600 }
+    ]
+  },
+  "robots": []
+}

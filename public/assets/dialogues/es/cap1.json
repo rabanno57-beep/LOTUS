@@ -1,0 +1,50 @@
+{
+  "dialogos": {
+    "mama_puerta": [
+      { "quien": "mama", "texto": "¡Que te vaya bien, hijo!", "emocion": "feliz" },
+      { "quien": "leo", "texto": "Ajá..." },
+      { "quien": "narrador", "texto": "Leo ni siquiera levantó la mirada del teléfono." }
+    ],
+    "tomas_salon": [
+      { "quien": "tomas", "texto": "¡Leo! Te estoy hablando desde hace rato.", "emocion": "sorpresa" },
+      { "quien": "leo", "texto": "¿Qué pasó?" },
+      { "quien": "tomas", "texto": "Te pregunté si vas a ir al parque el sábado." },
+      { "quien": "narrador", "texto": "Leo guardó el teléfono en el bolsillo." },
+      { "quien": "leo", "texto": "Ah, sí. Creo que sí." },
+      { "quien": "tomas", "texto": "¿Crees?", "emocion": "serio" },
+      { "quien": "leo", "texto": "Sí, sí. Ahí nos vemos." },
+      { "quien": "tomas", "texto": "Últimamente parece que hablo con una pared.", "emocion": "triste" },
+      { "quien": "leo", "texto": "No exageres.", "emocion": "feliz" },
+      { "quien": "narrador", "texto": "Pero Tomás no estaba bromeando. Durante el recreo, se sentó junto a Leo y comenzó a contarle algo que le había sucedido el día anterior." },
+      { "quien": "tomas", "texto": "Y entonces mi papá me dijo que..." },
+      { "quien": "narrador", "texto": "Tomás se detuvo. Leo seguía mirando la pantalla." },
+      { "quien": "tomas", "texto": "¿Me estás escuchando?", "emocion": "serio" },
+      { "quien": "leo", "texto": "Sí, claro." },
+      { "quien": "tomas", "texto": "¿Qué te acabo de decir?", "emocion": "serio" },
+      { "quien": "narrador", "texto": "Leo levantó la cabeza. No tenía idea." },
+      { "quien": "tomas", "texto": "Olvídalo.", "emocion": "triste" },
+      { "quien": "leo", "texto": "Espera, no te enojes.", "emocion": "sorpresa" },
+      { "quien": "tomas", "texto": "No estoy enojado. Solo que, a veces, prefiero hablar con alguien que realmente esté aquí.", "emocion": "serio" },
+      { "quien": "narrador", "texto": "Tomás se marchó. Leo sintió una pequeña molestia en el pecho, pero enseguida apareció otra notificación. La molestia desapareció de su atención. O eso creyó." }
+    ],
+    "mama_excursion": [
+      { "quien": "mama", "texto": "¿Cómo te fue en la escuela?", "emocion": "feliz" },
+      { "quien": "leo", "texto": "Todo bien." },
+      { "quien": "narrador", "texto": "Su madre comenzó a contarle que su abuela había encontrado unas fotografías antiguas de cuando él era pequeño." },
+      { "quien": "mama", "texto": "Estabas tan contento ese día de la excursión. ¿Te acuerdas?", "emocion": "feliz" },
+      { "quien": "leo", "texto": "¿Cuál excursión?" },
+      { "quien": "mama", "texto": "La del bosque. La de las botas rojas." },
+      { "quien": "narrador", "texto": "Leo observó sus zapatos." },
+      { "quien": "leo", "texto": "Ah, sí. Más o menos." },
+      { "quien": "mama", "texto": "Había otro niño contigo, ¿verdad? Siempre me contabas algo de él." },
+      { "quien": "narrador", "texto": "Leo sintió que una pieza de su memoria intentaba acomodarse, pero no logró reconocerla." },
+      { "quien": "leo", "texto": "No me acuerdo.", "emocion": "triste" },
+      { "quien": "mama", "texto": "Bueno, quizás cuando veas las fotografías lo recuerdes.", "emocion": "triste" }
+    ]
+  },
+  "burbujas": {
+    "ultima_cosa": [{ "quien": "leo", "texto": "Solo quiero revisar una última cosa...", "ms": 2200 }],
+    "cinco_minutos": [{ "quien": "leo", "texto": "Un video más y lo guardo...", "ms": 2200 }]
+  },
+  "robots": []
+}

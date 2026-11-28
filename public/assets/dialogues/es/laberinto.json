@@ -1,0 +1,49 @@
+{
+  "tarjeta": { "titulo": "EL LABERINTO DEL SCROLL", "lineas": ["AQUÍ LAS COSAS CAMBIAN", "CUANDO DEJAS DE PRESTARLES ATENCIÓN."] },
+  "dialogos": {
+    "mia_laberinto": [
+      { "quien": "mia", "texto": "Este es el Laberinto del Scroll. Aquí las cosas cambian cuando dejas de prestarles atención." },
+      { "quien": "leo", "texto": "¿Y cómo vamos a encontrar la salida?" },
+      { "quien": "mia", "texto": "Tenemos que buscar los fragmentos de memoria. Cada uno nos acerca un poco más a la salida." },
+      { "quien": "narrador", "texto": "La libreta de Mía tenía páginas llenas de dibujos de puertas y frases incompletas: «Recuerda la voz de...», «No olvides el día que...», «La última vez que vi a...»." },
+      { "quien": "leo", "texto": "¿Qué estás intentando recordar?" },
+      { "quien": "mia", "texto": "A mi hermano.", "emocion": "triste" }
+    ],
+    "mia_comparar": [
+      { "quien": "leo", "texto": "A veces siento que todos están haciendo algo importante menos yo.", "emocion": "triste" },
+      { "quien": "mia", "texto": "¿Y desde cuándo necesitas que otras personas te demuestren que tu vida vale la pena?", "emocion": "serio" },
+      { "quien": "mia", "texto": "Las pantallas muestran fragmentos. Un momento bonito, una foto, una sonrisa. No muestran todo lo que ocurre detrás." },
+      { "quien": "leo", "texto": "Lo sé." },
+      { "quien": "mia", "texto": "Saberlo no significa que no te afecte." },
+      { "quien": "leo", "texto": "¿A ti también te pasaba?" },
+      { "quien": "mia", "texto": "Mucho.", "emocion": "triste" }
+    ],
+    "mia_libreta": [
+      { "quien": "leo", "texto": "Yo le prometí algo...", "emocion": "triste" },
+      { "quien": "mia", "texto": "¿Qué cosa?" },
+      { "quien": "leo", "texto": "Todavía no lo recuerdo." },
+      { "quien": "narrador", "texto": "Mía abrió su libreta y anotó una frase: «Recordar no siempre significa encontrar una imagen. A veces significa volver a sentir algo que creías perdido»." }
+    ]
+  },
+  "burbujas": {
+    "que_buscamos": [
+      { "quien": "mia", "texto": "Espera. ¿Recuerdas qué estamos buscando?", "ms": 2400 },
+      { "quien": "leo", "texto": "Los fragmentos de memoria.", "ms": 1800 }
+    ],
+    "voz_anuncio": [{ "quien": "tomas", "texto": "¡Leo, ven! ¡Te estamos esperando!", "ms": 2400 }],
+    "juegos": [
+      { "quien": "leo", "texto": "Solo quiero ver...", "ms": 1500 },
+      { "quien": "mia", "texto": "¿Y crees que esa puerta nos ayudará?", "ms": 2200 }
+    ],
+    "mama_voz": [{ "quien": "mama", "texto": "Leo, ¿me estás escuchando?", "ms": 2400 }],
+    "cambian": [{ "quien": "mia", "texto": "Los muros se mueven cada vez que apartas la mirada.", "ms": 2800 }],
+    "fantasma": [{ "quien": "mia", "texto": "El puente no está... Aléjate y vuelve a mirar.", "ms": 3000 }],
+    "muro": [{ "quien": "mia", "texto": "Ese muro también cambiará si dejas de verlo.", "ms": 2800 }],
+    "popular": [
+      { "quien": "leo", "texto": "¿Otra vez aquí?", "ms": 1600 },
+      { "quien": "mia", "texto": "Aquí lo que parece más atractivo no siempre es lo que necesitamos.", "ms": 3000 }
+    ],
+    "oscura": [{ "quien": "mia", "texto": "Por aquí. La ruta que debes recordar.", "ms": 2400 }]
+  },
+  "robots": []
+}

@@ -1,0 +1,39 @@
+{
+  "tarjeta": { "titulo": "EL MUNDO DE LAS NOTIFICACIONES", "lineas": ["MENSAJES SIN RESPONDER. VIDEOS NUEVOS.", "SOLICITUDES DE AMISTAD. RECORDATORIOS."] },
+  "dialogos": {
+    "mia_torre": [
+      { "quien": "narrador", "texto": "En el cielo flotaban miles de pequeños círculos luminosos. Cada uno contenía una notificación. En el centro de la avenida había una torre enorme." },
+      { "quien": "mia", "texto": "Tenemos que atravesarlo.", "emocion": "serio" },
+      { "quien": "leo", "texto": "¿Qué pasa si no lo hacemos?" },
+      { "quien": "mia", "texto": "No podremos llegar al último mundo." }
+    ],
+    "distinguir": [
+      { "quien": "mia", "texto": "Escúchame. No puedes responder a todo al mismo tiempo. Nadie puede.", "emocion": "serio" },
+      { "quien": "leo", "texto": "¿Y si alguien me necesita?" },
+      { "quien": "mia", "texto": "Entonces tendrás que aprender a distinguir lo importante del ruido." },
+      { "quien": "narrador", "texto": "Leo recordó una tarde en la que su madre había intentado contarle que su abuela estaba enferma. Él estaba viendo videos. Le había dicho que después hablarían." },
+      { "quien": "narrador", "texto": "Cuando finalmente levantó la mirada, su madre ya se había ido a dormir. No había ocurrido una tragedia aquella noche. Pero él había perdido la oportunidad de escucharla." },
+      { "quien": "leo", "texto": "No necesito responder a todo inmediatamente. Puedo elegir cuándo mirar. Y puedo elegir a quién escuchar.", "emocion": "serio" },
+      { "quien": "mia", "texto": "Eso es.", "emocion": "feliz" }
+    ],
+    "lista": [
+      { "quien": "narrador", "texto": "Mía abrió su libreta y escribió: «No puedo recuperar todos los momentos que perdí, pero puedo aprender a no seguir perdiéndolos»." },
+      { "quien": "leo", "texto": "¿Estás bien?" },
+      { "quien": "mia", "texto": "No del todo. Pero estoy lista.", "emocion": "triste" }
+    ]
+  },
+  "burbujas": {
+    "voces": [
+      { "quien": "voz", "texto": "Leo, tienes mensajes sin responder.", "ms": 2000 },
+      { "quien": "voz", "texto": "Leo, alguien ha publicado algo sobre ti.", "ms": 2000 },
+      { "quien": "voz", "texto": "Leo, te estás perdiendo algo importante.", "ms": 2200 }
+    ],
+    "tomas_pantalla": [{ "quien": "tomas", "texto": "¿Por qué no me contestas?", "ms": 2200 }],
+    "mama_pantalla": [{ "quien": "mama", "texto": "¿Dónde estás, hijo?", "ms": 2200 }],
+    "responder": [
+      { "quien": "leo", "texto": "¡Tengo que responderles!", "ms": 1600 },
+      { "quien": "mia", "texto": "¡No son mensajes reales! ¡Leo, mírame!", "ms": 2200 }
+    ]
+  },
+  "robots": []
+}

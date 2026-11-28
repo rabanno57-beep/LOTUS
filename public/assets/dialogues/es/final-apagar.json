@@ -1,0 +1,25 @@
+{
+  "dialogos": {
+    "buenos_dias": [
+      { "quien": "leo", "texto": "¡Buenos días, mamá!", "emocion": "feliz" },
+      { "quien": "mama", "texto": "Buenos días, hijo. ¿Dormiste bien?", "emocion": "sorpresa" },
+      { "quien": "leo", "texto": "Sí. ¿Puedo ayudarte con las plantas?", "emocion": "feliz" },
+      { "quien": "narrador", "texto": "Su madre le entregó una pequeña regadera." }
+    ],
+    "fotos": [
+      { "quien": "narrador", "texto": "Durante varios minutos trabajaron juntos. Hablaron del desayuno. De la escuela. De las fotografías que su abuela había encontrado." },
+      { "quien": "leo", "texto": "¿Me las muestras otra vez?" },
+      { "quien": "narrador", "texto": "Cuando su madre mencionó la excursión, él pudo contarle lo que recordaba. Le habló de Mateo. De las botas. De la promesa." },
+      { "quien": "mama", "texto": "Me alegra que lo recuerdes.", "emocion": "feliz" },
+      { "quien": "leo", "texto": "Yo también.", "emocion": "feliz" }
+    ]
+  },
+  "burbujas": {
+    "telefono": [
+      { "quien": "narrador", "texto": "Por costumbre, extendió el dedo hacia la pantalla. Pero se detuvo.", "ms": 2600 },
+      { "quien": "leo", "texto": "Ahora no. Primero, lo de afuera.", "ms": 2400 }
+    ],
+    "regar": [{ "quien": "leo", "texto": "Listo.", "ms": 1000 }]
+  },
+  "robots": []
+}

@@ -1,0 +1,35 @@
+{
+  "tarjeta": { "titulo": "LA HABITACIÓN VACÍA", "lineas": ["NO HABÍA NOTIFICACIONES.", "NO HABÍA MÚSICA."] },
+  "dialogos": {
+    "donde": [
+      { "quien": "narrador", "texto": "Por primera vez desde que habían llegado a la Ciudad del Scroll, no escuchaban absolutamente nada. Sus botas resonaron sobre el suelo." },
+      { "quien": "leo", "texto": "¿Dónde estamos?" },
+      { "quien": "mia", "texto": "Creo que este es el último mundo." }
+    ],
+    "daniel_volver": [
+      { "quien": "narrador", "texto": "En la pantalla apareció una imagen de Daniel, sentado en su habitación, sosteniendo una pequeña caja de cartón." },
+      { "quien": "mia", "texto": "No sé cuánto tiempo he estado lejos de casa. No sé si Daniel todavía construye ciudades de cartón.", "emocion": "triste" },
+      { "quien": "leo", "texto": "Cuando regreses, puedes preguntárselo." },
+      { "quien": "mia", "texto": "¿Y si ya no quiere jugar conmigo?", "emocion": "triste" },
+      { "quien": "leo", "texto": "Entonces tendrás que escucharlo. No puedes obligarlo a olvidar lo que pasó, pero puedes demostrarle que ahora estás dispuesta a estar presente.", "emocion": "serio" },
+      { "quien": "mia", "texto": "Tienes razón." },
+      { "quien": "narrador", "texto": "En la pantalla aparecieron todos los recuerdos de Leo. No todos eran felices. Pero todos formaban parte de su vida. No necesitaba borrar los errores. Necesitaba aprender de ellos." },
+      { "quien": "narrador", "texto": "Entonces apareció un último mensaje: «¿QUIERES CONTINUAR?». Debajo había dos opciones: CONTINUAR. APAGAR." },
+      { "quien": "mia", "texto": "¿Qué vas a hacer?" },
+      { "quien": "mia", "texto": "Yo quiero volver a casa. Quiero hablar con Daniel. Quiero preguntarle cómo está. Y esta vez quiero escuchar la respuesta.", "emocion": "feliz" },
+      { "quien": "narrador", "texto": "«LA DECISIÓN ES TUYA»." }
+    ],
+    "continuar": [
+      { "quien": "narrador", "texto": "Continuar significaba seguir viendo imágenes. Seguir recibiendo respuestas. Seguir evitando las cosas que le resultaban difíciles." },
+      { "quien": "mia", "texto": "¿Estás seguro?", "emocion": "serio" },
+      { "quien": "narrador", "texto": "Leo no respondió. Tocó la opción: CONTINUAR." }
+    ],
+    "apagar": [
+      { "quien": "narrador", "texto": "Apagar significaba regresar a su vida. Una vida con responsabilidades y problemas. Pero también una vida en la que podría crear recuerdos nuevos." },
+      { "quien": "leo", "texto": "Creo que ya sé qué quiero hacer.", "emocion": "feliz" },
+      { "quien": "narrador", "texto": "Extendió la mano y tocó la palabra: APAGAR." }
+    ]
+  },
+  "burbujas": {},
+  "robots": []
+}

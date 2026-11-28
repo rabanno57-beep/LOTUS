@@ -1,0 +1,33 @@
+{
+  "dialogos": {
+    "mia_conoce": [
+      { "quien": "mia", "texto": "Si quieres salir, tendrás que aprender a mirar de otra manera.", "emocion": "serio" },
+      { "quien": "leo", "texto": "¿Quién eres?", "emocion": "sorpresa" },
+      { "quien": "mia", "texto": "Mía." },
+      { "quien": "leo", "texto": "¿Dónde estamos?" },
+      { "quien": "mia", "texto": "Ya lo leíste." },
+      { "quien": "leo", "texto": "¿Qué es este lugar?" },
+      { "quien": "mia", "texto": "Un lugar al que llegas cuando pasas tanto tiempo mirando una pantalla que dejas de prestar atención a todo lo demás.", "emocion": "serio" },
+      { "quien": "leo", "texto": "Eso no tiene sentido." },
+      { "quien": "mia", "texto": "Eso dije yo la primera vez.", "emocion": "feliz" },
+      { "quien": "leo", "texto": "¿Primera vez? ¿Cuánto tiempo llevas aquí?", "emocion": "sorpresa" },
+      { "quien": "mia", "texto": "No lo sé exactamente. Aquí es difícil medir el tiempo. Puedes pasar horas en un pasillo y sentir que solo fueron segundos.", "emocion": "triste" },
+      { "quien": "narrador", "texto": "En una de las paredes apareció una imagen de su habitación. Su cama. Su escritorio. Las fotografías. Las botas rojas." },
+      { "quien": "leo", "texto": "¡Esa es mi casa! ¡Necesito regresar!", "emocion": "sorpresa" },
+      { "quien": "mia", "texto": "Entonces tendrás que encontrar los fragmentos de tus recuerdos. Este lugar se alimenta de tu atención." },
+      { "quien": "leo", "texto": "¿Y tú cómo sabes todo eso?" },
+      { "quien": "narrador", "texto": "Mía abrió su libreta. En la primera página había una frase escrita con letras grandes: «Si no recuerdas quién eres, comienza por recordar qué cosas te importan»." },
+      { "quien": "mia", "texto": "Porque llevo demasiado tiempo intentando salir. Tenemos que irnos.", "emocion": "serio" }
+    ]
+  },
+  "burbujas": {
+    "hola": [{ "quien": "leo", "texto": "¿Hola? ¿Hay alguien?", "ms": 2000 }],
+    "bienvenido": [
+      { "quien": "voz", "texto": "BIENVENIDO A LA CIUDAD DEL SCROLL.", "ms": 2000 },
+      { "quien": "voz", "texto": "NO DEJES DE MIRAR.", "ms": 1600 },
+      { "quien": "leo", "texto": "¡Ya basta! ¡Quiero salir de aquí!", "ms": 2000 }
+    ],
+    "mira_otra_manera": [{ "quien": "mia", "texto": "Mira de otra manera: mantén SHIFT y verás lo que de verdad está ahí.", "ms": 3600 }]
+  },
+  "robots": []
+}

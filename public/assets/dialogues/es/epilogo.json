@@ -1,0 +1,22 @@
+{
+  "tarjeta": { "titulo": "MÁS ALLÁ DE LA PANTALLA", "lineas": ["ALGUNOS DÍAS DESPUÉS, LEO REGRESÓ AL PARQUE."] },
+  "dialogos": {
+    "por_fin": [
+      { "quien": "tomas", "texto": "¡Por fin! Pensé que te habías perdido.", "emocion": "feliz" },
+      { "quien": "leo", "texto": "Esta vez no.", "emocion": "feliz" },
+      { "quien": "narrador", "texto": "Ambos comenzaron a caminar." }
+    ]
+  },
+  "burbujas": {
+    "banca": [
+      { "quien": "narrador", "texto": "Uno de los niños llevaba unas botas rojas. Leo sonrió al verlas.", "ms": 2800 },
+      { "quien": "narrador", "texto": "Por un instante, recordó el bosque, la lluvia y el rostro de Mateo.", "ms": 2800 }
+    ],
+    "vibra": [
+      { "quien": "narrador", "texto": "La pantalla de su teléfono se encendió con una nueva notificación.", "ms": 2600 },
+      { "quien": "narrador", "texto": "Podía abrirla. O podía guardarlo y seguir disfrutando de aquella tarde.", "ms": 3200 }
+    ],
+    "guardado": [{ "quien": "narrador", "texto": "Eligió guardar el teléfono. Tomás lo esperaba cerca de la entrada del parque.", "ms": 3000 }]
+  },
+  "robots": []
+}

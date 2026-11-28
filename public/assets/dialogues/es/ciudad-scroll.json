@@ -1,0 +1,58 @@
+{
+  "_comentario": "Diálogos del capítulo 'La Ciudad del Scroll'. 'quien': leo | mia | narrador | algoritmo. 'si'/'no': la línea solo aparece si la condición se cumple (o no). 'emocion': normal | sorpresa | serio | triste.",
+
+  "dialogos": {
+    "mia_anuncio": [
+      { "quien": "leo", "texto": "¿Qué fue eso?", "emocion": "sorpresa", "si": "cayo" },
+      { "quien": "mia", "texto": "Una trampa.", "emocion": "serio", "si": "cayo" },
+      { "quien": "leo", "texto": "Pero solo estaba viendo un video.", "si": "cayo" },
+      { "quien": "leo", "texto": "¿De verdad todo esto está hecho de contenido?", "no": "cayo" },
+      { "quien": "mia", "texto": "Sí. Aquí cada cosa intenta conseguir que la mires.", "no": "cayo" },
+      { "quien": "mia", "texto": "No es el video lo que te atrapa. Es la sensación de que siempre hay algo mejor esperándote después.", "emocion": "serio" },
+      { "quien": "narrador", "texto": "Mía guardó la libreta en su chaqueta." },
+      { "quien": "mia", "texto": "Cuando algo consigue captar toda tu atención, dejas de observar lo que sucede a tu alrededor." },
+      { "quien": "narrador", "texto": "Por primera vez, Leo entendió que aquel mundo no necesitaba perseguirlo. Solo necesitaba mantenerlo distraído." },
+      { "quien": "mia", "texto": "Vamos. Tenemos que seguir." }
+    ],
+    "mia_silencio": [
+      { "quien": "narrador", "texto": "La puerta se cerró detrás de ellos. De repente, todo quedó en silencio." },
+      { "quien": "leo", "texto": "¿Qué quería de mí?", "emocion": "serio" },
+      { "quien": "mia", "texto": "Tu atención.", "emocion": "serio" },
+      { "quien": "mia", "texto": "Y cuando consigue tenerla, intenta que olvides todo lo demás." },
+      { "quien": "narrador", "texto": "Leo bajó la mirada hacia sus botas rojas. Una de ellas tenía una pequeña marca luminosa que antes no estaba allí." },
+      { "quien": "narrador", "texto": "Era el primer fragmento de un recuerdo." }
+    ]
+  },
+
+  "burbujas": {
+    "mira_otra_manera": [
+      { "quien": "mia", "texto": "Recuerda: mira de otra manera. Mantén SHIFT.", "ms": 2800 }
+    ],
+    "leo_no_responde": [
+      { "quien": "mia", "texto": "¡Leo!", "ms": 900 },
+      { "quien": "mia", "texto": "¡Leo, tenemos que seguir!", "ms": 1800 }
+    ],
+    "elige_cuando": [
+      { "quien": "mia", "texto": "Aquí lo que parece más atractivo no siempre es lo que necesitamos.", "ms": 3200 }
+    ],
+    "voz_anuncio": [
+      { "quien": "anuncio", "texto": "Oye, tú. Sí, tú. Mira este nuevo nivel. Nadie ha conseguido completarlo.", "ms": 3000 }
+    ],
+    "algoritmo": [
+      { "quien": "algoritmo", "texto": "Leo...", "ms": 1600 },
+      { "quien": "leo", "texto": "¿Cómo sabe mi nombre?", "ms": 1600 },
+      { "quien": "mia", "texto": "Porque sabe lo que miras. Y cuanto más tiempo le das, más aprende de ti.", "ms": 3000 },
+      { "quien": "algoritmo", "texto": "Puedo darte todo lo que quieras. Diversión. Respuestas. Historias. Amigos. Recuerdos.", "ms": 3200 },
+      { "quien": "algoritmo", "texto": "Puedo devolverte lo que has perdido. Solo tienes que quedarte.", "ms": 2800 },
+      { "quien": "mia", "texto": "¡No lo escuches!", "ms": 1300 },
+      { "quien": "mia", "texto": "¡Corre!", "ms": 1100 }
+    ]
+  },
+
+  "robots": ["¡Mira esto!", "¡No te lo pierdas!", "¡Solo un segundo más!", "¡Todos están hablando de esto!"],
+
+  "tarjeta": {
+    "titulo": "LA CIUDAD DEL SCROLL",
+    "lineas": ["BIENVENIDO A LA CIUDAD DEL SCROLL.", "NO DEJES DE MIRAR."]
+  }
+}

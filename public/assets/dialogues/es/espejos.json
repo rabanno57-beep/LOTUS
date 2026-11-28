@@ -1,0 +1,40 @@
+{
+  "tarjeta": { "titulo": "EL REINO DE LAS VIDAS PERFECTAS", "lineas": ["EN TODOS, LAS PERSONAS PARECÍAN FELICES.", "DEMASIADO FELICES."] },
+  "dialogos": {
+    "version": [
+      { "quien": "narrador", "texto": "En un espejo aparecía una versión de Leo con ropa elegante, una habitación enorme y una sonrisa permanente." },
+      { "quien": "leo", "texto": "¿Quién es ese?" },
+      { "quien": "mia", "texto": "Una versión de ti que cree que necesita ser diferente para gustarles a los demás." },
+      { "quien": "narrador", "texto": "La imagen del espejo levantó la mano. Él hizo lo mismo. Pero la imagen sonrió antes que él." }
+    ],
+    "tomas_espejo": [
+      { "quien": "narrador", "texto": "El espejo mostraba a Tomás conversando con un grupo de compañeros. Todos parecían divertirse. Leo no estaba con ellos." },
+      { "quien": "leo", "texto": "¿Por qué no me invitan?", "emocion": "triste" },
+      { "quien": "voz", "texto": "Porque no eres tan interesante como crees." },
+      { "quien": "narrador", "texto": "Leo sabía que aquel lugar estaba intentando engañarlo, pero las palabras se parecían demasiado a sus propios pensamientos." }
+    ],
+    "mia_playa": [
+      { "quien": "narrador", "texto": "En otro espejo aparecía Mía junto a su hermano Daniel. Ambos reían en una playa." },
+      { "quien": "mia", "texto": "Podría quedarme aquí.", "emocion": "triste" },
+      { "quien": "leo", "texto": "Pero no es real." },
+      { "quien": "mia", "texto": "Lo sé." },
+      { "quien": "leo", "texto": "Entonces, ¿por qué quieres quedarte?" },
+      { "quien": "mia", "texto": "Porque aquí todavía puedo cambiar las cosas.", "emocion": "triste" },
+      { "quien": "narrador", "texto": "Los espejos no solo mostraban vidas perfectas. Mostraban las vidas que cada uno deseaba tener. Y la posibilidad de escapar de aquello que les dolía." }
+    ],
+    "mateo_despues": [
+      { "quien": "mia", "texto": "¿Lo recordaste?" },
+      { "quien": "leo", "texto": "Se llamaba Mateo. Era mi amigo." },
+      { "quien": "mia", "texto": "¿Y qué pasó con él?" },
+      { "quien": "leo", "texto": "Nada malo. Simplemente crecimos y dejamos de vernos. Pero yo conservé las botas porque él me pidió que no lo olvidara." },
+      { "quien": "mia", "texto": "A veces, las personas siguen siendo importantes aunque ya no formen parte de nuestra vida cotidiana.", "emocion": "feliz" },
+      { "quien": "leo", "texto": "Y a veces nos preocupamos tanto por lo que queremos tener que dejamos de valorar lo que ya tuvimos." },
+      { "quien": "narrador", "texto": "El salón comenzó a desaparecer. En su lugar apareció un puente estrecho que conducía hacia una enorme torre negra." }
+    ]
+  },
+  "burbujas": {
+    "falso": [{ "quien": "mia", "texto": "Aquí nada es lo que parece. Mira de verdad.", "ms": 2800 }],
+    "puedes_ser": [{ "quien": "voz", "texto": "Puedes ser así. Solo tienes que seguir mirando.", "ms": 2800 }]
+  },
+  "robots": []
+}
