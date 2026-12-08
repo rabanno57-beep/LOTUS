@@ -13,7 +13,7 @@ const COLOR_QUIEN: Record<string, string> = {
 
 /** Frases cortas que aparecen sobre los personajes sin detener el juego (o en secuencias). */
 export class Burbujas {
-  private actual?: { c: Phaser.GameObjects.Container; objetivo: Objetivo; alto: number; hasta: number };
+  private actual?: { c: Phaser.GameObjects.Container; objetivo: Objetivo; alto: number; mitad: number; hasta: number };
   private cola: { lineas: LineaBurbuja[]; resolver: (q: string) => Objetivo; alFin?: () => void } | null = null;
   private reloj = 0;
 
@@ -46,15 +46,16 @@ export class Burbujas {
     g.fillStyle(borde).fillRect(-2, 0, 4, 1).fillRect(-1, 1, 2, 1); // colita
     t.setPosition(0, -2);
     const c = this.scene.add.container(0, 0, [g, t]).setDepth(60);
-    this.actual = { c, objetivo: this.cola.resolver(l.quien), alto: h, hasta: this.reloj + (l.ms ?? 2000) };
+    this.actual = { c, objetivo: this.cola.resolver(l.quien), alto: h, mitad: Math.ceil(w / 2), hasta: this.reloj + (l.ms ?? 2000) };
     this.colocar();
   }
 
   private colocar() {
     if (!this.actual) return;
     const cam = this.scene.cameras.main;
-    const { c, objetivo, alto } = this.actual;
-    const x = Phaser.Math.Clamp(objetivo.x, cam.scrollX + 72, cam.scrollX + cam.width - 72);
+    const { c, objetivo, alto, mitad } = this.actual;
+    // la burbuja entera (no solo su centro) queda dentro de la pantalla
+    const x = Phaser.Math.Clamp(objetivo.x, cam.scrollX + mitad + 2, cam.scrollX + cam.width - mitad - 2);
     const y = Math.max(objetivo.y - 20, cam.scrollY + alto + 4);
     c.setPosition(Math.round(x), Math.round(y));
   }

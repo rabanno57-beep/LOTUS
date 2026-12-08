@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { DISTRACCION } from '../config';
 import { texto, type TextoPixel } from '../systems/Texto';
+import { ALTO_CELDA, envolver, medir } from '../systems/FuentePixel';
 
 const COLORES = [0xff5ad9, 0x5ff2ff, 0xffe45c, 0x7dff9b, 0xc89bff];
 
@@ -32,6 +33,7 @@ export class Anuncio {
   private vozDicha = false;
 
   constructor(scene: Phaser.Scene, readonly d: DatosAnuncio, private alAvisar: (id: string) => void) {
+    Anuncio.ajustarATexto(d);
     const { x, y, w, h } = d;
     const marco = scene.add.graphics().setDepth(10);
     marco.fillStyle(0x120b24).fillRect(x - 2, y - 2, w + 4, h + 4);
@@ -46,6 +48,22 @@ export class Anuncio {
       .setOrigin(0.5, d.grande ? 0 : 0.5).setDepth(11);
     this.barra = scene.add.rectangle(x + 2, y + h - 3, 0, 1, 0x1a0f2e).setOrigin(0).setDepth(11);
     this.apagado = scene.add.rectangle(x, y, w, h, 0x0d0a16).setOrigin(0).setDepth(12).setAlpha(0);
+  }
+
+  /**
+   * Si el texto no cabe en la pantalla del anuncio (palabras largas o demasiadas líneas),
+   * agranda el anuncio lo justo: crece hacia los lados y hacia arriba, sin mover el poste.
+   */
+  private static ajustarATexto(d: DatosAnuncio) {
+    const lineas = envolver(d.texto, d.w - 4).split('\n');
+    const anchoTexto = Math.max(...lineas.map((l) => medir(l)));
+    const altoTexto = lineas.length * (ALTO_CELDA + 1) - 1;
+    const w = Math.max(d.w, anchoTexto + 6);
+    const h = d.grande ? d.h : Math.max(d.h, altoTexto + 6);
+    d.x -= Math.round((w - d.w) / 2);
+    d.y -= h - d.h;
+    d.w = w;
+    d.h = h;
   }
 
   get tieneZona() { return this.d.zonaDer > this.d.zonaIzq; }

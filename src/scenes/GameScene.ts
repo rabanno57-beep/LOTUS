@@ -232,8 +232,15 @@ export class GameScene extends Phaser.Scene {
           }, (id) => this.decir(id)));
           break;
         case 'texto':
-          texto(this, o.x, o.y, textoProp(o, 'texto'), { color: str(o, 'color') || COLOR.textoSuave, alinear: (str(o, 'alinear') || 'left') as 'left' })
-            .setDepth(18).setAlpha(0.95);
+          {
+            const t = texto(this, o.x, o.y, textoProp(o, 'texto'), { color: str(o, 'color') || COLOR.textoSuave, alinear: (str(o, 'alinear') || 'left') as 'left' })
+              .setDepth(18).setAlpha(0.95);
+            // que los carteles nunca queden cortados por el borde del mapa (la cámara no pasa de ahí)
+            t.setPosition(
+              Math.round(Phaser.Math.Clamp(t.x, 4, Math.max(4, this.map.widthInPixels - 4 - t.width))),
+              Math.round(Phaser.Math.Clamp(t.y, 4, Math.max(4, this.map.heightInPixels - 4 - t.height))),
+            );
+          }
           break;
         case 'robot': this.robots.push(new Robot(this, o.x, o.y, this.dialogos.robots ?? ['¡Mira esto!'], () => Sonido.tocar('notificacion', 400))); break;
         case 'figura': this.figuras.push(new Figura(this, o.x, o.y, num(o, 'rango_izq', o.x - 40), num(o, 'rango_der', o.x + 40), bool(o, 'risa'))); break;

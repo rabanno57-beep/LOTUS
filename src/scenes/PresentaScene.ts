@@ -24,26 +24,28 @@ export function crearLogoLoto(scene: Phaser.Scene) {
   p.aTextura(scene, 'logo-loto');
 }
 
-/** Pantalla de inicio: "LOTUS INNOVATION STUDIO presenta". Se puede saltar con cualquier botón. */
+/** Pantalla de inicio: logo original de LOTUS INNOVATION STUDIO + "presenta". Se puede saltar con cualquier botón. */
 export class PresentaScene extends Phaser.Scene {
   private c!: Controles;
   private listo = false;
 
   constructor() { super('Presenta'); }
 
+  preload() {
+    if (!this.textures.exists('logo-lotus')) this.load.image('logo-lotus', 'assets/logo/lotus.png');
+  }
+
   create() {
     this.c = new Controles(this);
     this.c.sincronizar();
     this.listo = false;
-    crearLogoLoto(this);
-    this.cameras.main.setBackgroundColor('#07050d');
-    const logo = this.add.image(ANCHO / 2, ALTO / 2 - 26, 'logo-loto').setScale(2).setAlpha(0);
-    const brillo = this.add.image(ANCHO / 2, ALTO / 2 - 26, 'brillo').setBlendMode(Phaser.BlendModes.ADD).setTint(0xff8ad0).setScale(2).setAlpha(0);
-    const nombre = texto(this, ANCHO / 2, ALTO / 2 + 16, ESTUDIO, { color: '#f4ecff', alinear: 'center' }).setOrigin(0.5).setAlpha(0);
-    const presenta = texto(this, ANCHO / 2, ALTO / 2 + 32, 'presenta', { color: '#b9a8e0', alinear: 'center' }).setOrigin(0.5).setAlpha(0);
-    this.tweens.add({ targets: [logo, nombre], alpha: 1, duration: 900, delay: 300 });
-    this.tweens.add({ targets: brillo, alpha: 0.5, duration: 1200, delay: 500, yoyo: true });
-    this.tweens.add({ targets: logo, y: logo.y - 3, duration: 1600, yoyo: true, repeat: -1, ease: 'Sine.easeInOut' });
+    // Logo original del estudio (incluye el nombre), sobre fondo blanco como el original.
+    this.cameras.main.setBackgroundColor('#fffffd');
+    const tex = this.textures.get('logo-lotus').getSourceImage();
+    // esquina superior izquierda en píxeles enteros para que el logo no se vea borroso
+    const logo = this.add.image(Math.round((ANCHO - tex.width) / 2), 5, 'logo-lotus').setOrigin(0).setAlpha(0);
+    const presenta = texto(this, ANCHO / 2, ALTO - 16, 'presenta', { color: '#6a5a8a', alinear: 'center' }).setOrigin(0.5).setAlpha(0);
+    this.tweens.add({ targets: logo, alpha: 1, duration: 900, delay: 300 });
     this.tweens.add({ targets: presenta, alpha: 1, duration: 700, delay: 1300 });
     this.time.delayedCall(700, () => Sonido.tocar('fragmento'));
     this.time.delayedCall(3600, () => this.seguir());
