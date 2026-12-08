@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { ALTO_CELDA, ESPACIO_FINO, envolver, medir } from './FuentePixel';
 import { COLOR } from './Paleta';
+import { adaptarTexto } from './Tactil';
 
 /**
  * Texto nítido con la fuente bitmap del juego.
@@ -19,7 +20,7 @@ export class TextoPixel extends Phaser.GameObjects.BitmapText {
   }
 
   setText(valor: string | string[]) {
-    let t = Array.isArray(valor) ? valor.join('\n') : String(valor);
+    let t = adaptarTexto(Array.isArray(valor) ? valor.join('\n') : String(valor));
     if (this.anchoMax) t = envolver(t, this.anchoMax / this.escala);
     // Centrado: todas las líneas con ancho par, para que nada quede a medio píxel.
     if (this.align === 1) t = t.split('\n').map((l) => (medir(l) % 2 ? l + ESPACIO_FINO : l)).join('\n');
